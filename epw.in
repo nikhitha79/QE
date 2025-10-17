@@ -1,0 +1,69 @@
+&inputepw
+  prefix         = 'cs2zrcl6'
+  outdir         = './'
+  dvscf_dir      = './save'
+  etf_mem        = 0
+  io_lvl_plrn    = 1
+  elph           = .true.
+  epbwrite       = .true.
+  epbread        = .false.
+  epwwrite       = .true.
+  epwread        = .false.
+  ephwrite       = .true.
+
+  wannierize     = .true.
+  nbndsub        = 100
+  bands_skipped = 'exclude_bands = 1:70'
+  num_iter       = 100
+  dis_win_min    = -20.0
+  dis_win_max    = 120.0
+  dis_froz_min   = -10.0
+  dis_froz_max   = 5.0
+  proj(1)        = 'Cl:p'
+  proj(2)        = 'Zr:d'
+  proj(3)        = 'Cs:s'
+
+  wdata(1)       = 'bands_plot = .true.'
+  wdata(2)       = 'begin kpoint_path'
+  wdata(3)       = 'G  0.0000000000  0.0000000000  0.0000000000  X  0.5000000000  0.0000000000  0.5000000000'
+  wdata(4)       = 'X  0.5000000000  0.0000000000  0.5000000000  U  0.6250000000  0.2500000000  0.6250000000'
+  wdata(5)       = 'U  0.6250000000  0.2500000000  0.6250000000  K  0.3750000000  0.3750000000  0.7500000000'
+  wdata(6)       = 'K  0.3750000000  0.3750000000  0.7500000000  G  0.0000000000  0.0000000000  0.0000000000'
+  wdata(7)       = 'G  0.0000000000  0.0000000000  0.0000000000  L  0.5000000000  0.5000000000  0.5000000000'
+  wdata(8)       = 'L  0.5000000000  0.5000000000  0.5000000000  W  0.5000000000  0.2500000000  0.7500000000'
+  wdata(9)       = 'W  0.5000000000  0.2500000000  0.7500000000  X  0.5000000000  0.0000000000  0.5000000000'
+  wdata(10)      = 'end kpoint_path'
+  wdata(11)      = 'bands_num_points = 20'
+  
+  elecselfen     = .false.
+  phonselfen     = .true.
+  a2f            = .true.
+  eliashberg     = .true.
+
+  fsthick        = 0.6
+  degaussw       = 0.1
+  
+  efermi_read    = .true.
+  fermi_energy   = 3.4803
+  
+  nkf1           = 6
+  nkf2           = 6
+  nkf3           = 6
+  nqf1           = 2
+  nqf2           = 2
+  nqf3           = 2
+
+  nk1            = 2
+  nk2            = 2
+  nk3            = 2
+  nq1            = 2
+  nq2            = 2
+  nq3            = 2
+/
+
+4 cartesian
+   0.000000000000000E+00   0.000000000000000E+00   0.000000000000000E+00
+   0.000000000000000E+00   0.000000000000000E+00  -0.500000000000000E+00
+   0.000000000000000E+00  -0.500000000000000E+00  -0.500000000000000E+00
+  -0.500000000000000E+00  -0.500000000000000E+00  -0.500000000000000E+00
+

@@ -1,0 +1,14 @@
+&inputph
+  tr2_ph = 1.0d-12,
+  prefix = 'cs2zrcl6',
+  fildvscf = 'cs2zrcl6.dvscf',
+  fildyn = 'cs2zrcl6.dyn',
+  outdir = './',
+  amass(1) = 35.543,
+  amass(2) = 132.905,
+  amass(3) = 91.224,
+  ldisp = .true.,
+  nq1 = 2, nq2 = 2, nq3 = 2,
+  electron_phonon = 'interpolated',
+  recover = .true.
+/
